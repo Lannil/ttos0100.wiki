@@ -18,7 +18,7 @@ Vaatimusmäärittelyn toimittaja on Anni Lajunen, toisen vuoden tieto- ja viesti
 
 ## Asiakastarina
 
-Tähän tulee asiakastarina.
+Prosessi alkaa siitä, että työn tilaaja, sekä opiskelija, joka opinnäytetyön tekee, esittelevät opinnäytetyöidean koulutusvastaavalle. Kun koulutusvastaava hyväksyy idean, hän määrittää samalla kaksi ohjaavaa opettajaa työlle. Ohjaavan opettajan 1 kanssa opiskelija hioo opinnäytetyön melkein valmiiksi, jonka jälkee ohjaava opettaja 2 lukee sen läpi, ja tekee omat korjausehdotuksensa. Tämän jälkeen opinnäytetyö lähtee arvioivaksi. Sen arvioivat opiskelija itse, ohjaavat opettajat sekä vertaisarvioija. Näistä jokaisesta arvosanasta ohjelma muodostaa opinnäytetyön arvosanan, joka lähtee eteenpäin opinnäytetyöryhmälle.
 
 ## Sidosryhmät ja profiilikuvaukset 
 
@@ -33,10 +33,11 @@ Sidosryhmiä on ajateltu kuusi erilaista:
 
 ## Sidosryhmäkuva
 
-[Sidosryhmäkuva](https://www.lucidchart.com/invitations/accept/854da3c6-e8f3-4150-ac68-9020c0d8c22f)
+![Sidosryhmäkuva](https://www.lucidchart.com/publicSegments/view/ca809f6b-86fb-4527-a5fa-4ba2251fd2f9/image.jpeg)
 
 ## Asiakaspolku
 
+![Asiakaspolku](https://www.lucidchart.com/publicSegments/view/928481c0-2fda-4e96-be79-4344641b0903/image.jpeg)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia
 
