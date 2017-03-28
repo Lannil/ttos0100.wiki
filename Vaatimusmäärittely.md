@@ -10,7 +10,7 @@ Tässä vaiheessa opinnäytetyö tehdään varsinaisesti. Tässä tukena toimii 
 
 ## Asiakas
 
-Karo Saharinen
+Karo Saharinen, kyberturvallisuuden koulutusvastaava
 
 ## Vaatimusmäärittelyn toimittaja
 
@@ -18,11 +18,11 @@ Vaatimusmäärittelyn toimittaja on Anni Lajunen, toisen vuoden tieto- ja viesti
 
 ## Asiakastarina
 
-Prosessi alkaa siitä, että työn tilaaja, sekä opiskelija, joka opinnäytetyön tekee, esittelevät opinnäytetyöidean koulutusvastaavalle. Kun koulutusvastaava hyväksyy idean, hän määrittää samalla kaksi ohjaavaa opettajaa työlle. Ohjaavan opettajan 1 kanssa opiskelija hioo opinnäytetyön melkein valmiiksi, jonka jälkee ohjaava opettaja 2 lukee sen läpi, ja tekee omat korjausehdotuksensa. Tämän jälkeen opinnäytetyö lähtee arvioivaksi. Sen arvioivat opiskelija itse, ohjaavat opettajat sekä vertaisarvioija. Näistä jokaisesta arvosanasta ohjelma muodostaa opinnäytetyön arvosanan, joka lähtee eteenpäin opinnäytetyöryhmälle.
+Prosessi alkaa siitä, että työn tilaaja, sekä opiskelija, joka opinnäytetyön tekee, esittelevät opinnäytetyöidean koulutusvastaavalle. Kun koulutusvastaava hyväksyy idean, hän määrittää samalla kaksi ohjaavaa opettajaa työlle Samalla hän kirjaa nämä ohjelmaan, jolloin opettajat pääsevät tutustumaan kyseiseen opinnäytetyöhön. Opiskelija päivittää ohjelmaan versiot opinnäytetyöstään, jolloin ohjaava opettaja 1 pystyy seuraamaan ja ohjaamaan opinnäytetyön edistymistä. Kun opinnäytetyö alkaa olla valmis, ohjaava opettaja 2 lukee sen läpi, ja tekee omat korjausehdotuksensa. Tämän jälkeen opinnäytetyö lähtee arvioivaksi. Sen arvioivat opiskelija itse, ohjaavat opettajat sekä vertaisarvioija. Näistä jokaisesta arvosanasta ohjelma muodostaa opinnäytetyön arvosanan, joka lähtee eteenpäin opinnäytetyöryhmälle.O
 
 ## Sidosryhmät ja profiilikuvaukset 
 
-Sidosryhmiä on ajateltu kuusi erilaista:
+Sidosryhmiä on kuusi erilaista:
 
 * **Opiskelija**, joka tekee opinnäytetyön.
 * **Vertaisarvioija**, toinen opiskelija
@@ -30,6 +30,13 @@ Sidosryhmiä on ajateltu kuusi erilaista:
 * **Koulutusvastaava**, joka hyväksyy opinnäytetyön aiheen
 * **Ohjaaja opettaja 1**, joka ohjaa opiskelijaa opinnäytetyön tekovaiheessa
 * **Ohjaava opettaja 2**, joka pysyy hieman sivummalla, ja antaa omat ohjeensa ennen viimeistä versiota.
+
+* Profiili 1
+* Profiili 2
+* Profiili 3
+* Profiili 4
+* Profiili 5
+* Profiili 6
 
 ## Sidosryhmäkuva
 
@@ -41,21 +48,22 @@ Sidosryhmiä on ajateltu kuusi erilaista:
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia
 
-Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam,
-
-Id	Vaatimuksen kuvaus	kategoria	Vastuullinen
-GENREQ001	Vaatimus?	Mikä osa-alue	Kuka vastaa
-GENREQ002	Vaatimus?	Mikä osa-alue	Kuka vastaa
-GENREQ003	Vaatimus?	Mikä osa-alue	Kuka vastaa
-GENREQ004	Vaatimus?	Mikä osa-alue	Kuka vastaa
-GENREQ005	Vaatimus?	Mikä osa-alue	Kuka vastaa
-
-
-## Yleiset käyttötapaukset (General Use Cases)
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+|**ID**|**Kuvaus**|**Vastuussa**|
+|AB01|Sisäänkirjautuminen vaatii tunnistautumisen JAMKin tunnuksilla|Anni Lajunen|
+|AB02|Käytettävissä kolmella kielellä|Anni Lajunen|
+|AB03|Opiskelijan pitää pystyä kirjautumaan myös vertaisarvioijaksi|Anni Lajunen|
+|AB04|Arvioijat pystyvät seuraamaan prosessin etenemistä|Anni Lajunen|
+|AB05|Opiskelijalle tulee arvosana omaan tietoonsa kun se on annettu|Anni Lajunen|
+|AB06|Ohjaavien opettajien status muuttuu kun opinnäytetyöstä palautetaan versio 1.0|Anni Lajunen|
+|AB07|Opinnäytetyötä ei voi aloittaa ennenkuin koulutusvastaava on hyväksynyt aiheen|Anni Lajunen|
+|AB08|Kaikki versiot säilyvät palvelussa|Anni Lajunen|
+|AB09|Palvelu lähettää automaattisesti opinnäytetyöarvosanaehdotuksen opinnäytetyöryhmälle|Anni Lajunen|
+|AB10|Palvelu tekee varmuuskopioita kymmenen minuutin välein työstä|Anni Lajunen|
 
 
+
+
+## Yleiset käyttötapaukset
 
 Käyttötapaus	Linkki	Muuta
 Käyttötapaus LOREM IPSUM1	Use Case 1	-
