@@ -89,9 +89,9 @@ Tässä tapauksessa on puolestaan tilanne, jolloin kaikki arvioijat lisätään 
 
 
 ### Palvelun ominaisuudet
-[Ominaisuus #1](https://github.com/Lannil/ttos0100/wiki/Ominaisuus-%231)
-[Ominaisuus #2](https://github.com/Lannil/ttos0100/wiki/Ominaisuus-%232)
-[Ominaisuus #3](https://github.com/Lannil/ttos0100/wiki/Ominaisuus-%233)
+* [Ominaisuus #1](https://github.com/Lannil/ttos0100/wiki/Ominaisuus-%231)
+* [Ominaisuus #2](https://github.com/Lannil/ttos0100/wiki/Ominaisuus-%232)
+* [Ominaisuus #3](https://github.com/Lannil/ttos0100/wiki/Ominaisuus-%233)
 
 ## Touchpoint
 
