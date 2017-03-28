@@ -31,6 +31,7 @@ Sidosryhmiä on kuusi erilaista:
 * **Ohjaaja opettaja 1**, joka ohjaa opiskelijaa opinnäytetyön tekovaiheessa
 * **Ohjaava opettaja 2**, joka pysyy hieman sivummalla, ja antaa omat ohjeensa ennen viimeistä versiota.
 
+### Asiakasprofiilit
 * Profiili 1
 * Profiili 2
 * Profiili 3
@@ -46,93 +47,76 @@ Sidosryhmiä on kuusi erilaista:
 
 ![Asiakaspolku](https://www.lucidchart.com/publicSegments/view/928481c0-2fda-4e96-be79-4344641b0903/image.jpeg)
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia
 
-|**ID**|**Kuvaus**|**Vastuussa**|
-|AB01|Sisäänkirjautuminen vaatii tunnistautumisen JAMKin tunnuksilla|Anni Lajunen|
-|AB02|Käytettävissä kolmella kielellä|Anni Lajunen|
-|AB03|Opiskelijan pitää pystyä kirjautumaan myös vertaisarvioijaksi|Anni Lajunen|
-|AB04|Arvioijat pystyvät seuraamaan prosessin etenemistä|Anni Lajunen|
-|AB05|Opiskelijalle tulee arvosana omaan tietoonsa kun se on annettu|Anni Lajunen|
-|AB06|Ohjaavien opettajien status muuttuu kun opinnäytetyöstä palautetaan versio 1.0|Anni Lajunen|
-|AB07|Opinnäytetyötä ei voi aloittaa ennenkuin koulutusvastaava on hyväksynyt aiheen|Anni Lajunen|
-|AB08|Kaikki versiot säilyvät palvelussa|Anni Lajunen|
-|AB09|Palvelu lähettää automaattisesti opinnäytetyöarvosanaehdotuksen opinnäytetyöryhmälle|Anni Lajunen|
-|AB10|Palvelu tekee varmuuskopioita kymmenen minuutin välein työstä|Anni Lajunen|
+
 
 
 
 
 ## Yleiset käyttötapaukset
 
-Käyttötapaus	Linkki	Muuta
-Käyttötapaus LOREM IPSUM1	Use Case 1	-
-Käyttötapaus LOREM IPSUM2	Use Case 2	-
-Käyttötapaus LOREM IPSUM3	Use Case 3	-
-Käyttötapaus LOREM IPSUM3	Use Case 4	-
-Käyttötapaus LOREM IPSUM3	Use Case 5	-
+### User Case 1
 
 
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-Id	Vaatimuksen kuvaus	kategoria	Vastuullinen
-REQ001	Vaatimus?	Mikä osa-alue	Kuka vastaa
-REQ002	Vaatimus?	Mikä osa-alue	Kuka vastaa
-REQ003	Vaatimus?	Mikä osa-alue	Kuka vastaa
-REQ004	Vaatimus?	Mikä osa-alue	Kuka vastaa
-REQ005	Vaatimus?	Mikä osa-alue	Kuka vastaa
+### User Case 2
 
 
-## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+## Yleiset toiminnalliset vaatimukset
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+|**ID**|**Kuvaus**|
+|:----:|:----:|
+|AB01|Sisäänkirjautuminen vaatii tunnistautumisen JAMKin tunnuksilla|
+|AB02|Käytettävissä kolmella kielellä|
+|AB03|Opiskelijan pitää pystyä kirjautumaan myös vertaisarvioijaksi|
+|AB04|Arvioijat pystyvät seuraamaan prosessin etenemistä|
+|AB05|Opiskelijalle tulee arvosana omaan tietoonsa kun se on annettu|
+|AB06|Ohjaavien opettajien status muuttuu kun opinnäytetyöstä palautetaan versio 1.0|
+|AB07|Opinnäytetyötä ei voi aloittaa ennenkuin koulutusvastaava on hyväksynyt aiheen|
+|AB08|Tieto täytyy olla hallittavissa ja muokattavissa koko ajan|
+|AB09|Palvelu lähettää automaattisesti opinnäytetyöarvosanaehdotuksen opinnäytetyöryhmälle|
 
-## Suorituskyky? (Performance)
+## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-Id	Vaatimuksen kuvaus	kategoria	Vastuullinen
-REQ00x	Vaatimus?	Suorituskyky	Kuka vastaa
-REQ00x	Vaatimus?	Suorituskyky	Kuka vastaa
-REQ00x	Vaatimus?	Suorituskyky	Kuka vastaa
-
-
-## Luotettavuus?
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-Id	Vaatimuksen kuvaus	kategoria	Vastuullinen
-REQ00x	Vaatimus?	Luotettavuus	Kuka vastaa
-REQ00x	Vaatimus?	Luotettavuus	Kuka vastaa
-REQ00x	Vaatimus?	Luotettavuus	Kuka vastaa
+|**ID**|**Vaatimus**|
+|:----:|:----:|
+|ABF01|Kaikki opinnäytetyön versiot säilyvät palvelussa|
+|ABF02|Palvelusta on saatavilla myös mobiili- sekä tabletversio|
+|ABF03|Palvelu tekee varmuuskopioita kymmenen minuutin välein työstä|
+|ABF04|Palvelun täytyy päästä käsiksi JAMKin verkkoon myös ulkopuolelta|
 
 
-## Tietoturva?
+## Suorituskyky
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+|**ID**|**Vaatimus**|
+|:----:|:----:|
+|ABG01|Palvelun täytyy toimia myös hitaammalla netillä|
+|ABG02|Ruuhkanhallinta kunnossa|
+|ABG03|Tarpeeksi kevyt myös mobiili- ja tablet laitteille|
 
-Id	Vaatimuksen kuvaus	kategoria	Vastuullinen
-REQ00x	Vaatimus?	Tietoturva	Kuka vastaa
-REQ00x	Vaatimus?	Tietoturva	Kuka vastaa
-REQ00x	Vaatimus?	Tietoturva	Kuka vastaa
-REQ00x	Vaatimus?	Tietoturva	Kuka vastaa
-REQ00x	Vaatimus?	Tietoturva	Kuka vastaa
-REQ00x	Vaatimus?	Tietoturva	Kuka vastaa
+## Luotettavuus
 
+|**ID**|**Vaatimus**|
+|:----:|:----:|
+|ABH01|Sertifikaatti kunnossa|
+|ABH02|Ei mainoksia|
+
+## Tietoturva
+
+|**ID**|**Vaatimus**|
+|:----:|:----:|
+|ABK01|Käyttää suojattua yhteyttä|
+|ABK02|Serveritiloihin rajattu pääsy|
+|ABK03|Salaukseen käytettävä vähintään SHA-2|
 
 ## Käytettävyys
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-Id	Vaatimuksen kuvaus	kategoria	Vastuullinen
-REQ00x	Vaatimus?	Käytettävyys	Kuka vastaa
-REQ00x	Vaatimus?	Käytettävyys	Kuka vastaa
-REQ00x	Vaatimus?	Käytettävyys	Kuka vastaa
-REQ00x	Vaatimus?	Käytettävyys	Kuka vastaa
-REQ00x	Vaatimus?	Käytettävyys	Kuka vastaa
+|**ID**|**Vaatimus**|
+|:----:|:----:|
+|ABL01|Tekstin kokoa voi muuttaa selaimen asetuksilla|
+|ABL02|Värimaailma on mietitty ottaen huomioon värisokeat|
 
 ## Palvelu MockUp-prototyyppi
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Tähän tulee kuva.
+
