@@ -84,7 +84,7 @@ Tässä tapauksessa on puolestaan tilanne, jolloin kaikki arvioijat lisätään 
 
 ## Yleiset käyttötapaukset
 
-Palveluun liittyminen
+[Palveluun liittyminen](https://github.com/Lannil/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-1) (Käyttötapaus 1)
 Arvioijien lisääminen
 
 ## Touchpoint
