@@ -1,3 +1,22 @@
+# Sisältö
+
+* [[Johdanto|Johdanto -ref]]
+* Palvelukuvaus
+* Asiakas
+* Vaatimusmäärittelyn toimittaja
+* Asiakastarina
+* Sidosryhmät ja profiilikuvaukset
+* Asiakaspolku
+* Yleiset käyttötapaukset
+* Touchpoint
+* Yleiset toiminnalliset vaatimukset
+* Palveluun liittyvät ei-toiminnalliset vaatimukset
+* Suorituskyky
+* Luotettavuus
+* Tietoturva
+* Käytettävyys
+* Palvelu MockUp-prototyyppi
+
 ## Johdanto
 
 Tarkoitus on suunnitella ohjelma, jonka avulla voitaisiin uudistaan opinnäytetöiden arviointiprosessi. Tällä hetkellä prosessi ei kulje kovin automaattisesti. Asiakas on kehittänyt raakaversion ohjelmasta, mutta sitä pitäisi kehittää ja edistää paljon.
@@ -39,18 +58,13 @@ Sidosryhmiä on kuusi erilaista:
 * [Petteri Pihi](https://github.com/Lannil/ttos0100/wiki/Asiakasprofiili-%235) Tilaaja 2
 * [Oili Opas](https://github.com/Lannil/ttos0100/wiki/Asiakasprofiili-%236) Opettaja 1
 
-## Sidosryhmäkuva
+### Sidosryhmäkuva
 
 ![Sidosryhmäkuva](https://www.lucidchart.com/publicSegments/view/ca809f6b-86fb-4527-a5fa-4ba2251fd2f9/image.jpeg)
 
 ## Asiakaspolku
 
 ![Asiakaspolku](https://www.lucidchart.com/publicSegments/view/928481c0-2fda-4e96-be79-4344641b0903/image.jpeg)
-
-
-
-
-
 
 
 ## Yleiset käyttötapaukset
@@ -67,6 +81,10 @@ Tässä tapauksessa käsitellään tilannetta, jossa opiskelija saa tunnukset pa
 Tässä tapauksessa on puolestaan tilanne, jolloin kaikki arvioijat lisätään arvioijiksi kyseiselle opiskelijoille.
 
 ![User Case2](https://www.lucidchart.com/publicSegments/view/8376ab95-2e18-4af7-87f2-e0c4e32cb170/image.jpeg)
+
+## Touchpoint
+
+![Tounchpoint](https://www.lucidchart.com/publicSegments/view/b5a37667-63e1-487e-9eaf-bda0c413993e/image.jpeg)
 
 ## Yleiset toiminnalliset vaatimukset
 
