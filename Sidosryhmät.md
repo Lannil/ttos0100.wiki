@@ -1,4 +1,4 @@
-Tällä sivulla esitellään harjoitustyön sidosryhmät.
+Tällä sivulla esitellään harjoitustyön sidosryhmät, sekä kuvataan niiden sidoryhmäkartta.
 
 ### Sidosryhmä #1
 
