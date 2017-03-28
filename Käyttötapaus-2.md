@@ -3,7 +3,7 @@
 ## Kun palveluun liitytään
 Tässä vaiheessa opiskelija täyttää vertaisarvioijan tiedot arviointia varten. Tietoja voi muokata milloin tahansa asetuksista. Kun koulutusvastaava on hyväksynyt opinnäytetyön aiheen, hän liittää työhön kaksi kappaletta opinnäytetyön ohjaajia.
 
-##Tunnusten taso
+## Tunnusten taso
 * Koulutusvastaava - voi hallinnoida koko työtä koko ajan
 * Opiskelija - voi hallinnoida työtä täysin, kun saa hyväksytyn vastauksen siihen asti, kunnes palauttaa version 1.0
 * Ohjaavat opettajat - näkevät työn koko ajan, mutta muuttuvat arvioijiksi versiossa 1.0
