@@ -57,6 +57,9 @@ Sidosryhmiä on kuusi erilaista:
 
 ### User Case 1
 
+Tässä tapauksessa käsitellään tilannetta, jossa opiskelija saa tunnukset palveluun ja aloittaa opinnäytetyön tekemisen.
+
+![User Case1](https://www.lucidchart.com/publicSegments/view/790154db-573a-4937-9341-88b2bd44115e/image.jpeg)
 
 
 ### User Case 2
