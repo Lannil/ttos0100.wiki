@@ -87,6 +87,10 @@ Tässä tapauksessa on puolestaan tilanne, jolloin kaikki arvioijat lisätään 
 * [Palveluun liittyminen](https://github.com/Lannil/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-1) (Käyttötapaus 1)
 * [Arvioijien lisääminen](https://github.com/Lannil/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-2) (Käyttötapaus 2)
 
+Ominaisuus 1
+Ominaisuus 2
+Ominaisuus 3
+
 ## Touchpoint
 
 ![Tounchpoint](https://www.lucidchart.com/publicSegments/view/b5a37667-63e1-487e-9eaf-bda0c413993e/image.jpeg)
@@ -99,11 +103,12 @@ Tässä tapauksessa on puolestaan tilanne, jolloin kaikki arvioijat lisätään 
 |AB02|Käytettävissä kolmella kielellä|
 |AB03|Opiskelijan pitää pystyä kirjautumaan myös vertaisarvioijaksi|
 |AB04|Arvioijat pystyvät seuraamaan prosessin etenemistä|
-|AB05|Opiskelijalle tulee arvosana omaan tietoonsa kun se on annettu|
+|AB05|Opiskelijalle tulee arvosanaehdotus omaan tietoonsa kun se on annettu|
 |AB06|Ohjaavien opettajien status muuttuu kun opinnäytetyöstä palautetaan versio 1.0|
 |AB07|Opinnäytetyötä ei voi aloittaa ennenkuin koulutusvastaava on hyväksynyt aiheen|
 |AB08|Tieto täytyy olla hallittavissa ja muokattavissa koko ajan|
 |AB09|Palvelu lähettää automaattisesti opinnäytetyöarvosanaehdotuksen opinnäytetyöryhmälle|
+|AB010|Työ näkyy vertaisarvioijalle vasta versio 1.0 jälkeen|
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
@@ -113,6 +118,8 @@ Tässä tapauksessa on puolestaan tilanne, jolloin kaikki arvioijat lisätään 
 |ABF02|Palvelusta on saatavilla myös mobiili- sekä tabletversio|
 |ABF03|Palvelu tekee varmuuskopioita kymmenen minuutin välein työstä|
 |ABF04|Palvelun täytyy päästä käsiksi JAMKin verkkoon myös ulkopuolelta|
+|ABF05|Järjestelmän ilmoitukset toimivat ilman viivettä|
+
 
 
 ## Suorituskyky
@@ -121,7 +128,6 @@ Tässä tapauksessa on puolestaan tilanne, jolloin kaikki arvioijat lisätään 
 |:----:|:----:|
 |ABG01|Palvelun täytyy toimia myös hitaammalla netillä|
 |ABG02|Ruuhkanhallinta kunnossa|
-|ABG03|Tarpeeksi kevyt myös mobiili- ja tablet laitteille|
 
 ## Luotettavuus
 
@@ -134,7 +140,7 @@ Tässä tapauksessa on puolestaan tilanne, jolloin kaikki arvioijat lisätään 
 
 |**ID**|**Vaatimus**|
 |:----:|:----:|
-|ABK01|Käyttää suojattua yhteyttä|
+|ABK01|Käyttää salattua yhteyttä|
 |ABK02|Serveritiloihin rajattu pääsy|
 |ABK03|Salaukseen käytettävä vähintään SHA-2|
 
@@ -150,3 +156,11 @@ Tässä tapauksessa on puolestaan tilanne, jolloin kaikki arvioijat lisätään 
 Tähän tulee kuva.
 
 [Linkki prototyyppiin](https://ninjamock.com/s/CGQKL)
+
+## Testitapaukset
+
+Testi 1
+Testi 2
+Testi 3
+Testi 4
+Testi 5
