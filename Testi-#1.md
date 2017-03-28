@@ -1,6 +1,6 @@
 # Testi 1
 
-**Kuvaus: **Testissä testataan sisäänkirjaus järjestelmään.
+**Kuvaus:** Testissä testataan sisäänkirjaus järjestelmään.
 
 ### Alkutilanne
 
