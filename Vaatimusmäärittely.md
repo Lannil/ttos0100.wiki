@@ -1,6 +1,6 @@
 # Sisältö
 
-* [[Johdanto|Johdanto -ref]]
+* Johdanto
 * Palvelukuvaus
 * Asiakas
 * Vaatimusmäärittelyn toimittaja
@@ -81,6 +81,11 @@ Tässä tapauksessa käsitellään tilannetta, jossa opiskelija saa tunnukset pa
 Tässä tapauksessa on puolestaan tilanne, jolloin kaikki arvioijat lisätään arvioijiksi kyseiselle opiskelijoille.
 
 ![User Case2](https://www.lucidchart.com/publicSegments/view/8376ab95-2e18-4af7-87f2-e0c4e32cb170/image.jpeg)
+
+## Yleiset käyttötapaukset
+
+Palveluun liittyminen
+Arvioijien lisääminen
 
 ## Touchpoint
 
