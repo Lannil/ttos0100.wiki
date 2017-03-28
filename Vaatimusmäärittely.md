@@ -87,9 +87,11 @@ Tässä tapauksessa on puolestaan tilanne, jolloin kaikki arvioijat lisätään 
 * [Palveluun liittyminen](https://github.com/Lannil/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-1) (Käyttötapaus 1)
 * [Arvioijien lisääminen](https://github.com/Lannil/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-2) (Käyttötapaus 2)
 
-Ominaisuus 1
-Ominaisuus 2
-Ominaisuus 3
+
+### Palvelun ominaisuudet
+[Ominaisuus #1](https://github.com/Lannil/ttos0100/wiki/Ominaisuus-%231)
+[Ominaisuus #2](https://github.com/Lannil/ttos0100/wiki/Ominaisuus-%232)
+[Ominaisuus #3](https://github.com/Lannil/ttos0100/wiki/Ominaisuus-%233)
 
 ## Touchpoint
 
@@ -159,8 +161,8 @@ Tähän tulee kuva.
 
 ## Testitapaukset
 
-Testi 1
-Testi 2
-Testi 3
-Testi 4
-Testi 5
+* [Testi #1](https://github.com/Lannil/ttos0100/wiki/Testi-%231)
+* [Testi #2](https://github.com/Lannil/ttos0100/wiki/Testi-%232)
+* [Testi #3](https://github.com/Lannil/ttos0100/wiki/Testi-%233)
+* [Testi #4](https://github.com/Lannil/ttos0100/wiki/Testi-%234)
+* [Testi #5](https://github.com/Lannil/ttos0100/wiki/Testi-%235)
