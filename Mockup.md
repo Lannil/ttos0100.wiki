@@ -1,1 +1,3 @@
-Tähän sivulle tulee palvelun Mockup-toteutus.
+Tältä sivulta löytyy linkki harjoitustyön Mockup-toteukseen, jonne on rakennettu kymmenen sivun esimerkkikokonaisuus.
+
+[Mockup-toteutus](https://ninjamock.com/s/CGQKL)
