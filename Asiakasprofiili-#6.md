@@ -1,6 +1,6 @@
 # Asiakasprofiili #6
 
-
+![Asiakasprofiili6](http://papunet.net/sites/papunet.net/files/kuvapankki/mina_0.jpg)
 
 ## Oili Opas
 
