@@ -1,1 +1,1 @@
-Tähän sivulle tulee Mockup-kaavio.
+Tähän sivulle tulee palvelun Mockup-toteutus.
