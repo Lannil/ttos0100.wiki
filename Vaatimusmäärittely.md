@@ -120,3 +120,4 @@ Sidosryhmiä on kuusi erilaista:
 
 Tähän tulee kuva.
 
+[Linkki prototyyppiin](https://ninjamock.com/s/CGQKL)
