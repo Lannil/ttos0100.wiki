@@ -32,7 +32,7 @@ Sidosryhmiä on kuusi erilaista:
 * **Ohjaava opettaja 2**, joka pysyy hieman sivummalla, ja antaa omat ohjeensa ennen viimeistä versiota.
 
 ### Asiakasprofiilit
-* Profiili 1
+* [Olli Opiskelija](https://github.com/Lannil/ttos0100/wiki/Asiakasprofiili-%231) Opiskelija 1
 * Profiili 2
 * Profiili 3
 * Profiili 4
