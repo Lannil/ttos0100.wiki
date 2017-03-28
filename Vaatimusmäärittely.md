@@ -33,11 +33,11 @@ Sidosryhmiä on kuusi erilaista:
 
 ### Asiakasprofiilit
 * [Olli Opiskelija](https://github.com/Lannil/ttos0100/wiki/Asiakasprofiili-%231) Opiskelija 1
-* Profiili 2
-* Profiili 3
-* Profiili 4
-* Profiili 5
-* Profiili 6
+* [Teemu Tasavertainen](https://github.com/Lannil/ttos0100/wiki/Asiakasprofiili-%232) Opiskelija 2
+* [Arto Avuton](https://github.com/Lannil/ttos0100/wiki/Asiakasprofiili-%233) Opiskelija 3
+* [Antti Ammattilainen](https://github.com/Lannil/ttos0100/wiki/Asiakasprofiili-%234)Tilaaja 1
+* [Petteri Pihi](https://github.com/Lannil/ttos0100/wiki/Asiakasprofiili-%235) Tilaaja 2
+* [Oili Opas](https://github.com/Lannil/ttos0100/wiki/Asiakasprofiili-%236) Opettaja 1
 
 ## Sidosryhmäkuva
 
