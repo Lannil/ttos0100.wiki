@@ -1,10 +1,10 @@
 # Testi 1
 
-**Kuvaus:** Testissä testataan sisäänkirjaus järjestelmään.
+**Kuvaus:** Testissä testataan sisäänkirjautuminen järjestelmään.
 
 ### Alkutilanne
 
-Järjestelmään tehdyillä tunnuksilla pystyy kirjautumaan järjestelmään. Sisäänkirjautuminen vaatii kuitenkin oikeat tunnukset. Lukitusominaisuudella pyritään estämään murtaminen yrittämällä liian monesti.
+Järjestelmään tehdyillä tunnuksilla pystyy kirjautumaan järjestelmään. Sisäänkirjautuminen vaatii kuitenkin oikeat tunnukset. [Lukitusominaisuudella](https://github.com/Lannil/ttos0100/wiki/Ominaisuus-%231) pyritään estämään murtaminen yrittämällä liian monesti.
 
 ### Testiaskeleet
 
