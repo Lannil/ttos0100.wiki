@@ -3,7 +3,7 @@
 **Kuvaus:** Testissä testataan versionhallinnan palautuvuutta ja luotettavuutta.
 
 ### Alkutilanne
-Jotta versionhallinta-ominaisuus toimii, kuten palvelussa on suunniteltu, sen täytyy olla ehdottoman luotettava.
+Jotta [versionhallinta-ominaisuus](https://github.com/Lannil/ttos0100/wiki/Ominaisuus-%232) toimii, kuten palvelussa on suunniteltu, sen täytyy olla ehdottoman luotettava.
 
 
 ### Testiaskeleet
