@@ -4,7 +4,7 @@
 
 ### Alkutilanne
 
-Kommentointi-ominaisuudella halutaan ohjaajien itse voivan vaikuttaa kommenttiensa näkyvyyteen. Ne eivät kuitenkaan saa estää jouhevaa työntekoa.
+[Kommentointi-ominaisuudella](https://github.com/Lannil/ttos0100/wiki/Ominaisuus-%233) halutaan ohjaajien itse voivan vaikuttaa kommenttiensa näkyvyyteen. Ne eivät kuitenkaan saa estää jouhevaa työntekoa.
 
 ### Testiaskeleet
 
