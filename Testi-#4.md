@@ -1,17 +1,17 @@
 # Testi 4
 
-**Kuvaus:** Testissä testataan 
+**Kuvaus:** Testissä testataan versionhallinnan palautuvuutta ja luotettavuutta.
 
 ### Alkutilanne
-
+Jotta versionhallinta-ominaisuus toimii, kuten palvelussa on suunniteltu, sen täytyy olla ehdottoman luotettava.
 
 
 ### Testiaskeleet
 
-Ensin testataan toimivilla tunnuksilla, että päästään sisälle.
-Seuraavaksi testataan oikealla tunnuksella, mutta väärällä salasanalla, että saadaan tunnus lukkoon.
-Viimeisenä yritetään väärällä tunnuksella, jonka ei pitäisi johtaa mihinkään.
+* Irrotetaan versionhallintaa säilyttävät palvelimet verkosta esittäen vikatilannetta ja käynnistetään ne uudestaan.
+* Tehdään sama siten, että testitunnuksilla on työ auki ja virta katkeaa a) palvelimista ja b) päätteestä. Käynnistetään uudelleen ja testataan hävisikö tietoja.
+* Testataan suurilla versiotiedostoilla, sekä maksimimäärällä versioita
 
 ### Testin lopputulokset
 
-Ohjelma toimi juuri niinkuin pitikin, testitunnus saatiin lukkoon. 
+Kaikki versiot palautuivat kuten pitikin, eikä mitään jäänyt välistä missään tilanteessa.
