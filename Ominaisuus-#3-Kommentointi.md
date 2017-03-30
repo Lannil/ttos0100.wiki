@@ -1,4 +1,4 @@
-# Ominaisuus 3
+# Ominaisuus 3 Kommentointi
 
 ## Kuvaus
 Ominaisuuden tarkoituksena on helpottaa ohjaavien opettajien kommentointia työhön. Samoin kuin työn tilaajan, sekä koulutusvastaavan tarvittaessa.
