@@ -1,4 +1,4 @@
-# Ominaisuus 2
+# Ominaisuus 2 Versionhallinta
 
 ## Kuvaus
 Ominaisuuden tarkoituksena hallita opinnäytetyön versionhallintaa. Samalla kun työtä kirjoittaa palveluun, voi normaalista opiskelijan aloitusnäkymästä seurata versiohistoriaa, ja valita haluamansa version.
