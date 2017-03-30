@@ -5,9 +5,9 @@
 
 ### Kuvaus
 
-Hallitsee opinnäytetyön versionhallintaa
-Työn edetessä versiohistoriaa voi seurata opiskelijanäkymästä
-Edelliseen versioon voi aina palata, mutta sen päälle ei voi tallentaa
+* Hallitsee opinnäytetyön versionhallintaa
+* Työn edetessä versiohistoriaa voi seurata opiskelijanäkymästä
+* Edelliseen versioon voi aina palata, mutta sen päälle ei voi tallentaa
 
 ## Toiminta
 
