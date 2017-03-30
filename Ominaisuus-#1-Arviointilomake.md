@@ -2,11 +2,13 @@
 
 
 * Ominaisuuden vastuuhenkilö: Anni Lajunen
-* Status Ehdotus
+* Status _Ehdotus_
 
 ### Kuvaus
 
-Ominaisuudessa kuvataan jokaisen arvioijan arviointilomake
+* Arviointilomake on jokaiselle arvioijalle samannäköinen
+* Arviointilomake on tallennettavissa ennen lähettämistä
+* Lähetyksen jälkeen lomaketta ei voi enää muuttaa
 
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
@@ -16,15 +18,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
 * [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
 
-### Mahdolliset käyttäjätarinat (User Storys)
+### Mahdolliset käyttäjätarinat
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
-
-### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
-
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+* _Itsearviointilomake Olli Opiskelijalle on tärkeä,koska haluaa nähdä millä tavalla muuta työtä arvioivat_
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
